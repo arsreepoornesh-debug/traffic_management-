@@ -1,0 +1,72 @@
+# Configuration for Chennai Traffic Congestion Management System
+
+# YOLO Configuration
+yolo:
+  model: "yolov8n.pt"  # yolov8n, yolov8s, yolov8m, yolov8l, yolov8x
+  confidence: 0.25
+  iou_threshold: 0.45
+  device: "cuda"  # cuda or cpu
+  vehicle_classes: [2, 3, 5, 7]  # car, motorcycle, bus, truck
+
+# CNN Configuration
+cnn:
+  input_size: [224, 224]
+  num_classes: 3  # Low, Medium, High
+  batch_size: 32
+  learning_rate: 0.001
+  model_path: "data/models/cnn_traffic.h5"
+
+# ML Configuration
+ml:
+  model_type: "random_forest"
+  n_estimators: 100
+  max_depth: 15
+  min_samples_split: 5
+  min_samples_leaf: 2
+  model_path: "data/models/ml_signal_predictor.pkl"
+
+# GNN Configuration
+gnn:
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  learning_rate: 0.01
+  epochs: 100
+  model_path: "data/models/gnn_traffic.pth"
+
+# Traffic Control Configuration
+traffic_control:
+  update_interval: 10  # seconds
+  junction_capacity: 50  # vehicles per junction
+  min_signal_duration: 10  # seconds
+  max_signal_duration: 90  # seconds
+  free_flow_threshold: 10  # vehicles for free-flow mode
+  ambulance_priority_duration: 90  # seconds
+
+# Chennai Junctions
+junctions:
+  Guindy:
+    video_source: 0  # 0 for webcam, or path to video/image file (e.g., "data/sample_videos/traffic.mp4" or "data/sample_videos/traffic.jpg")
+    coordinates: [12.9716, 80.2206]
+  Velachery:
+    video_source: 0  # Supports: webcam (0,1,2...), video files (.mp4,.avi), image files (.jpg,.png), RTSP (rtsp://...), HTTP (http://...)
+    coordinates: [12.9700, 80.2195]
+  Adyar:
+    video_source: 0
+    coordinates: [12.9750, 80.2220]
+  Thiruvanmiyur:
+    video_source: 0
+    coordinates: [12.9780, 80.2600]
+  Tharamani:
+    video_source: 0
+    coordinates: [12.9800, 80.2400]
+  Saidapet:
+    video_source: 0
+    coordinates: [12.9730, 80.2300]
+
+# Dashboard Configuration
+dashboard:
+  refresh_interval: 10  # seconds
+  port: 8501
+  host: "localhost"
+

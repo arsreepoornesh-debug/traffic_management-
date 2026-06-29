@@ -1,0 +1,184 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Guindy",
+      "data": {
+        "vehicle_count": 0,
+        "congestion_level": "Medium",
+        "ambulance_detected": false,
+        "signal_state": "green",
+        "current_duration": 30
+      }
+    },
+    {
+      "id": 1,
+      "name": "Velachery",
+      "data": {
+        "vehicle_count": 0,
+        "congestion_level": "Medium",
+        "ambulance_detected": false,
+        "signal_state": "red",
+        "current_duration": 30
+      }
+    },
+    {
+      "id": 2,
+      "name": "Adyar",
+      "data": {
+        "vehicle_count": 0,
+        "congestion_level": "Medium",
+        "ambulance_detected": false,
+        "signal_state": "red",
+        "current_duration": 30
+      }
+    },
+    {
+      "id": 3,
+      "name": "Thiruvanmiyur",
+      "data": {
+        "vehicle_count": 0,
+        "congestion_level": "Medium",
+        "ambulance_detected": false,
+        "signal_state": "green",
+        "current_duration": 30
+      }
+    },
+    {
+      "id": 4,
+      "name": "Tharamani",
+      "data": {
+        "vehicle_count": 0,
+        "congestion_level": "Medium",
+        "ambulance_detected": false,
+        "signal_state": "red",
+        "current_duration": 30
+      }
+    },
+    {
+      "id": 5,
+      "name": "Saidapet",
+      "data": {
+        "vehicle_count": 0,
+        "congestion_level": "Medium",
+        "ambulance_detected": false,
+        "signal_state": "green",
+        "current_duration": 30
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "data": {
+        "distance": 5.2,
+        "capacity": 100
+      }
+    },
+    {
+      "from": 1,
+      "to": 0,
+      "data": {
+        "distance": 5.2,
+        "capacity": 100
+      }
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "data": {
+        "distance": 6.5,
+        "capacity": 120
+      }
+    },
+    {
+      "from": 2,
+      "to": 0,
+      "data": {
+        "distance": 6.5,
+        "capacity": 120
+      }
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "data": {
+        "distance": 6.8,
+        "capacity": 90
+      }
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "data": {
+        "distance": 6.8,
+        "capacity": 90
+      }
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "data": {
+        "distance": 4.5,
+        "capacity": 110
+      }
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "data": {
+        "distance": 4.5,
+        "capacity": 110
+      }
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "data": {
+        "distance": 3.2,
+        "capacity": 100
+      }
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "data": {
+        "distance": 3.2,
+        "capacity": 100
+      }
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "data": {
+        "distance": 2.8,
+        "capacity": 95
+      }
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "data": {
+        "distance": 2.8,
+        "capacity": 95
+      }
+    },
+    {
+      "from": 5,
+      "to": 0,
+      "data": {
+        "distance": 5.5,
+        "capacity": 105
+      }
+    },
+    {
+      "from": 0,
+      "to": 5,
+      "data": {
+        "distance": 5.5,
+        "capacity": 105
+      }
+    }
+  ]
+}
